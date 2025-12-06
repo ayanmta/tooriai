@@ -1,0 +1,7 @@
+{
+  "name": "Toori AI",
+  "description": "A high-fidelity AI media generation platform for music, video, and lyrics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
